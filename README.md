@@ -1,10 +1,10 @@
 # Study Rooms
 
-Shared Pomodoro rooms, synced live. Create a room, send the code or invite link, and everyone studies on the same timer. No sign-up, no database, just a link.
-
-![Study Rooms in action](docs/screenshot.png)
+Shared Pomodoro rooms that stay in sync. Create a room, send the code, and everyone studies on the same timer, with no sign-up and no database.
 
 **Live demo:** https://malakmo7amed309.github.io/study-rooms/
+
+![Screenshot](docs/screenshot.png)
 
 ## Standout feature
 
